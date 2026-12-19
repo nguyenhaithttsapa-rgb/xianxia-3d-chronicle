@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nguyenhaithttsapa-rgb.github.io/xianxia-3d-chronicle/sitemap.xml
